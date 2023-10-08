@@ -70,7 +70,7 @@ Create a Util class by appending `s` to the name of the topic the Util class is 
 
 E.g. when the Util class provides method to simplify working with `array`s the Util class would be named `Arrays`. 
 
-Examples from the Java runtime that use this naming scheme are `java.util.Arrays` or java.util.Collections`.
+Examples from the Java runtime that use this naming scheme are `java.util.Arrays` or `java.util.Collections`.
 
 However, the trailing `s` may also be interpreted as a plural name and mislead the reader to think of the class as some kind of collection. E.g. `Files` may mean "multiple `File` objects" or "the Util class for the `File` topic". Especially when working with business domain classes introducing "plural" types beside the singular class is a common practices. Think of `Account` and `Accounts`. Because of this using the `s` suffix is not a reliable way to tell that a class is a Util class.
 
