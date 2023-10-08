@@ -56,7 +56,7 @@ _(Notice: the `package-private` test code trick does not work when using Java mo
 
 ## Naming Util Classes
 
-The name of a Util class should reflect to topic its methods are dealing with. In addition the name should tell the class is a Util class. There are some commonly used ways to achieve this.
+The name of a Util class should reflect the topic its methods are dealing with. In addition the name should tell the class is a Util class. There are some commonly used ways to achieve this.
 
 ### `<<Topic>>Util` or `<<Topic>>Utils`
 
