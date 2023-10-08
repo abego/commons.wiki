@@ -1,4 +1,6 @@
-A Util or utility class in Java is a class that contains static methods of "common interest". I.e. the methods are intended to be used across an application or even cross multiple applications. Typically a specific Util class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
+A Util or utility class in Java is a class that contains public static methods of "common interest". I.e. the methods are intended to be used at multiple places in an application or even cross multiple applications. 
+
+Typically a Util class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
 
 The skeleton of a Util class may look like this:
 ```
@@ -17,7 +19,7 @@ public final class <<Topic>>Util {
 
 The class is `final` because Util classes must not be extended.
 
-A Util class is a container for static methods and not intended to be instantiated. Therefore the constructor is not `public`. 
+A Util class is a container for `public static` methods and not intended to be instantiated. Therefore the constructor is not `public`. 
 
 ## `private` vs. `package-private` Constructor
 
@@ -48,4 +50,35 @@ class <<Topic>>UtilTest {
 
 _(Notice: the `package-private` test code trick does not work when using Java modules (Java 9+) and putting main and test code in two different modules, because with Java modules "slip packages" (using the same package in two modules) is not allowed.)_
 
-See also: [Java Utility Classes (in Baeldung "Java Helper vs. Utility Classes")](https://www.baeldung.com/java-helper-vs-utility-classes#java-utility-classes)
+## Naming Util Classes
+
+The name of a Util class should reflect to topic its methods are dealing with. In addition the name should tell the class is a Util class. There are some commonly used ways to achieve this.
+
+### `<<Topic>>Util` or `<<Topic>>Utils`
+
+Create a Util class by appending `Util` or `Utils` to the name of the topic the Util class is about. 
+
+E.g. when the Util class provides method to simplify working with `File` objects the Util class would be named `FileUtil` or `FileUtils`.
+
+### `<<Topic>>s` 
+
+Create a Util class by appending `s` to the name of the topic the Util class is about, especially when the topic name is a type name.
+
+E.g. when the Util class provides method to simplify working with `array`s the Util class would be named `Arrays`. 
+
+Examples from the Java runtime that use this naming scheme are `java.util.Arrays` or java.util.Collections`.
+
+However, the trailing `s` may also be interpreted as a plural name and mislead the reader to think of the class as some kind of collection. E.g. `Files` may mean "multiple `File` objects" or "the Util class for the `File` topic". Especially when working with business domain classes introducing "plural" types beside the singular class is a common practices. Think of `Account` and `Accounts`. Because of this using the `s` suffix is not a reliable way to tell that a class is a Util class.
+
+### `Util`, `Utils` or `Utilities`
+
+One may name a Util class  `Util`, `Utils` or `Utilities`. In that case you may be able to tell the topic of the class by looking at the context of the class, like the package it belongs to.
+
+### Other Names
+
+Following a certain naming convention is not required for a class to be Util class. Therefore you will find classes that are Util classes but you cannot tell that by their name. You just need to know it.
+
+An example from the Java runtime of a Util class with such a "free name" is `java.lang.Math`.
+
+## Reading Tips
+- [Java Utility Classes (in Baeldung "Java Helper vs. Utility Classes")](https://www.baeldung.com/java-helper-vs-utility-classes#java-utility-classes)
