@@ -80,7 +80,7 @@ One may name a Util class  `Util`, `Utils` or `Utilities`. In that case you may 
 
 ### Other Names
 
-Following a certain naming convention is not required for a class to be Util class. Therefore you will find classes that are Util classes but you cannot tell that by their name. You just need to know it.
+Following a certain naming convention is not required for a class to be a Util class. Therefore you will find classes that are Util classes but you cannot tell that by their name. You just need to know it.
 
 An example from the Java runtime of a Util class with such a "free name" is `java.lang.Math`.
 
