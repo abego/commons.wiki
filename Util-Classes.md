@@ -1,6 +1,10 @@
+## Introduction
+
 A Util or utility class in Java is a class that contains public static methods of "common interest". I.e. the methods are intended to be used at multiple places in an application or even cross multiple applications. 
 
 Typically a Util class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
+
+## Util Class Skeleton
 
 The skeleton of a Util class may look like this:
 ```
