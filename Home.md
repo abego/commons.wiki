@@ -1,1 +1,1 @@
-This wiki is about the [abego-commons](https://github.com/abego/commons) project and "common" software development topics.
+This wiki is about the [abego Commons](https://github.com/abego/commons) project, a collection of utilities to simplify Java development.
