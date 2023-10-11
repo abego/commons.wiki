@@ -1,6 +1,6 @@
 ## Introduction
 
-A Util or Utility class in Java is a class that contains public static methods of "common interest". I.e. the methods are intended to be used at multiple places in an application or even cross multiple applications. 
+A Utility class (or Util class) in Java is a class that contains public static methods of "common interest". I.e. the methods are intended to be used at multiple places in an application or even cross multiple applications. 
 
 Typically a Util class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
 
@@ -80,9 +80,9 @@ One may name a Util class  `Util`, `Utils` or `Utilities`. In that case you may 
 
 ### Other Names
 
-Following a certain naming convention is not required for a class to be a Util class. Therefore you will find classes that are Util classes but you cannot tell that by their name. You just need to know it.
+Following a fixed naming convention is not required for a class to be a Util class. Sometimes you will find classes that are Util classes but you cannot tell that by their name. If not by its name you can identify a class as a Util class by checking its API: when it only contains static methods and no way to create instances it is a Util class.
 
-An example from the Java runtime of a Util class with such a "free name" is `java.lang.Math`.
+An example from the Java runtime of a Util class with a "free name" is `java.lang.Math`.
 
 ## Reading Tips
 - [Java Utility Classes (in Baeldung "Java Helper vs. Utility Classes")](https://www.baeldung.com/java-helper-vs-utility-classes#java-utility-classes)
