@@ -2,7 +2,7 @@
 
 A utility class (or Util class) in Java is a class that contains public static methods of "common interest" and are a mean of code reuse and code structuring. I.e. the methods are intended to be used at multiple places in an application or even cross multiple applications (even if they are "currently" called just once). 
 
-Typically a utility class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
+Typically, a utility class groups methods that are related to the same topic. Ideally, the name of the class reflects this topic.
 
 ## Utility Class Skeleton
 
@@ -60,7 +60,7 @@ The name of a utility class should reflect the topic its methods are dealing wit
 
 ### `<<Topic>>Util` or `<<Topic>>Utils`
 
-Create a utility class by appending `Util` or `Utils` to the name of the topic the Util class is about. 
+Create a utility class by appending `Util` or `Utils` to the name of the topic the utility class is about. 
 
 E.g. when the utility class provides method to simplify working with `File` objects the utility class would be named `FileUtil` or `FileUtils`.
 
@@ -82,9 +82,9 @@ Sometimes, especially in smaller code bases, the names `Util`, `Utils` or `Utili
 
 ### Other Names
 
-Following a fixed naming convention is not required for a class to be a Util class. Sometimes you will find classes that are Util classes but you cannot tell that by their name.
+Following a fixed naming convention is not required for a class to be a utility class. Sometimes you will find classes that are utility classes but you cannot tell that by their name.
 
-An example from the Java runtime of a Util class with a "free name" is `java.lang.Math`.
+An example from the Java runtime of a utility class with a "free name" is `java.lang.Math`.
 
 ## Reading Tips
 - [Java Utility Classes (in Baeldung "Java Helper vs. Utility Classes")](https://www.baeldung.com/java-helper-vs-utility-classes#java-utility-classes)
