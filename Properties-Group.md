@@ -10,7 +10,7 @@ import org.abego.commons.util.PropertiesGroup;
 ```
 In this example the name of the Properties group is `mytools.maven`. This Properties group also uses the shared group `abego` (*).
 
-Later one can access the values of the Properties group with code like this, with `"mvn"` being the default value for the property when the property is not specified externally:
+Later one can access the values of the Properties group with code like this, with `"mvn"` being the default value for the property `"mytools.maven.tool"` when the property is not specified externally:
 ```
 String mvnTool = propertiesGroup.getProperty("mytools.maven.tool", "mvn"));
 ```
