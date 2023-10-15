@@ -40,14 +40,14 @@ These rules lead to the following "lookup order":
 - "{workingDirectory}/{groupName}.properties"
 - "{homeDirectory}/{groupName}-{userName}.properties"
 - "{homeDirectory}/{groupName}.properties"
-- "{homeDirectory}/.config/abego.org/{groupName}-{userName}.properties"
-- "{homeDirectory}/.config/abego.org/{groupName}.properties"
-- "{workingDirectory}/abego-{userName}.properties"
-- "{workingDirectory}/abego.properties"
-- "{homeDirectory}/abego-{userName}.properties"
-- "{homeDirectory}/abego.properties"
-- "{homeDirectory}/.config/abego.org/abego-{userName}.properties"
-- "{homeDirectory}/.config/abego.org/abego.properties"
+- "{homeDirectory}/.config/abego.org/{groupName}-{userName}.properties"  (*)
+- "{homeDirectory}/.config/abego.org/{groupName}.properties" (*)
+- "{workingDirectory}/abego-{userName}.properties" (*)
+- "{workingDirectory}/abego.properties" (*)
+- "{homeDirectory}/abego-{userName}.properties" (*)
+- "{homeDirectory}/abego.properties" (*)
+- "{homeDirectory}/.config/abego.org/abego-{userName}.properties" (*)
+- "{homeDirectory}/.config/abego.org/abego.properties" (*)
 
 _("{workingDirectory}", "{homeDirectory}" and "{userName}" correspond to the System properties "{user.dir}", "{user.home}" and "{user.name}".)
 
