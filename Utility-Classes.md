@@ -86,5 +86,13 @@ Following a fixed naming convention is not required for a class to be a utility 
 
 An example from the Java runtime of a utility class with a "free name" is `java.lang.Math`.
 
+## The "Utility Class" Ambiguity
+
+Notice there is not just one definition for "utility class". The term "utility class" may also be used with other meanings. E.g. the class documentation for the JRE class `java.beans.PropertyChangeSupport` starts with:
+
+> This is a *utility class* that can be used by beans that support bound properties. ...
+
+However, according to "our" definition the class `PropertyChangeSupport` is not a utility class. Some people would call `PropertyChangeSupport` a "Helper class".
+
 ## Reading Tips
 - [Java Utility Classes (in Baeldung "Java Helper vs. Utility Classes")](https://www.baeldung.com/java-helper-vs-utility-classes#java-utility-classes)
